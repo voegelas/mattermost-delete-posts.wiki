@@ -25,7 +25,7 @@ List the channels.
 SELECT t.DisplayName AS Team, c.DisplayName AS Channel, c.Id AS ChannelId, COUNT(p.Id) AS Posts
 FROM Channels AS c
 LEFT JOIN Posts AS p ON c.Id = p.ChannelId
-LEFT JOIN Teams AS t ON t.Id = c.TeamId
+LEFT JOIN Teams AS t ON c.TeamId = t.Id
 GROUP BY t.DisplayName, c.DisplayName, c.Id
 ORDER BY t.DisplayName, c.DisplayName;
 ```
