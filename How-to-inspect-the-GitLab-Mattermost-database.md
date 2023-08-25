@@ -9,9 +9,7 @@ su -s /bin/bash - gitlab-psql
 Start the PostgreSQL command-line client, connect to the database and list the tables.
 
 ```
-gitlab-psql
-\l
-\c mattermost_production
+gitlab-psql -d mattermost_production
 \d
 \d Channels
 \d Teams
